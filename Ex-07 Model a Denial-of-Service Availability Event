@@ -1,0 +1,10 @@
+capacity = 100
+
+requests = int(input("Enter number of requests: "))
+
+if requests > capacity:
+    print("Server overloaded!")
+    print("Service unavailable.")
+else:
+    print("Server is working normally.")
+    print("Service available.")

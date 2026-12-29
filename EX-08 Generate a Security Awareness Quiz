@@ -1,0 +1,21 @@
+score = 0
+
+print("1. Should you share your password?")
+print("a) Yes")
+print("b) No")
+
+ans = input("Enter answer: ")
+
+if ans.lower() == "b":
+    score += 1
+
+print("2. What should you do with suspicious emails?")
+print("a) Click the link")
+print("b) Delete or report it")
+
+ans = input("Enter answer: ")
+
+if ans.lower() == "b":
+    score += 1
+
+print("Your score:", score, "/2")
